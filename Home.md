@@ -1,8 +1,8 @@
 Welcome to the lilDocs wiki!
 
 [lilDocs Live](#)
-* [MVP List](#)
-* [Schema](#)
+* [MVP List](https://github.com/lilwanngg/lilDocs/wiki/MVP-List)
+* [Schema](https://github.com/lilwanngg/lilDocs/wiki/Schema)
 * [Sample State](#)
 * [Frontend routes and components](#)
 * [Backend routes](#)
