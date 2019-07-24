@@ -18,6 +18,8 @@
 |-------------|-----------|--------------------------------|
 | **`id`**          | integer   | not null, primary key          |
 | **`comment`**     | text    | not null, indexed              |
+| **`start_index`**     | integer    | not null              |
+| **`end_index`**     | integer    | not null              |
 | **`user_id`**     | integer   | not null, indexed, foreign key |
 | **`parent_id`**   | integer   | indexed, foreign key |
 | **`doc_id`**      | integer   | not null, indexed, foreign key |
