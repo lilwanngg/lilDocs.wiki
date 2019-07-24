@@ -46,3 +46,29 @@
 
 * indexed on `user_id`, which is also a foreign key
 * content may be null
+
+***
+
+## Edit Permissions
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| **`id`**          | integer   | not null, primary key          |
+| **`doc_id`**       | integer    | not null, indexed, foreign key      |
+| **`user_id`**     | integer   | not null, indexed, foreign key |
+| **`created_at`**  | datetime  | not null                       |
+| **`updated_at`**  | datetime  | not null                       |
+
+* indexed on `doc_id` and `user_id` as foreign keys
+
+***
+
+## View Permissions
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| **`id`**          | integer   | not null, primary key          |
+| **`doc_id`**       | integer    | not null, indexed, foreign key      |
+| **`user_id`**     | integer   | not null, indexed, foreign key |
+| **`created_at`**  | datetime  | not null                       |
+| **`updated_at`**  | datetime  | not null                       |
+
+* indexed on `doc_id` and `user_id` as foreign keys
