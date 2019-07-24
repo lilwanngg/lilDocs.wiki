@@ -37,7 +37,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | **`id`**          | integer   | not null, primary key          |
-| **`title`**       | string    | not null, indexed              |
+| **`title`**       | string    | not null, indexed, default: Untitled              |
 | **`content`**     | text      |                        |
 | **`user_id`**     | integer   | not null, indexed, foreign key |
 | **`created_at`**  | datetime  | not null                       |
