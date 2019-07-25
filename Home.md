@@ -3,6 +3,6 @@ Welcome to the lilDocs wiki!
 [lilDocs Live](#)
 * [MVP List](https://github.com/lilwanngg/lilDocs/wiki/MVP-List)
 * [Schema](https://github.com/lilwanngg/lilDocs/wiki/Schema)
-* [Sample State](#)
+* [Sample State](https://github.com/lilwanngg/lilDocs/wiki/Sample-State)
 * [Frontend routes and components](#)
 * [Backend routes](#)
