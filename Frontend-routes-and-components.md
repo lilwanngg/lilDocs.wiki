@@ -17,5 +17,6 @@ The following components will be rendered in the `main component` section of the
 * `/documents`
   * `DocumentForm` - start a new document
   * `DocumentIndex` - all existing documents
+    * `DocumentIndexItem` - individual documents
 * `/documents/:documentId/edit`
   * `DocumentForm`
