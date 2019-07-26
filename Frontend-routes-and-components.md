@@ -8,14 +8,14 @@ Components will render onto the page as follows
 
 The following components will be rendered in the `main component` section of the App
 
-* /
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /documents
-  * DocumentForm - start a new document
-  * DocumentIndex - all existing documents
-* /documents/:documentId/edit
-  * DocumentForm
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/documents`
+  * `DocumentForm` - start a new document
+  * `DocumentIndex` - all existing documents
+* `/documents/:documentId/edit`
+  * `DocumentForm`
