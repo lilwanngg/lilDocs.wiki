@@ -2,7 +2,7 @@
 
 ## `users & documents`
 * `POST /api/users(.:format) api/users#create` - creates a new user
-* `DELETE /api/session(.:format) api/sessions#destroy` - logout`
+* `DELETE /api/session(.:format) api/sessions#destroy` - logout
 * `POST /api/session(.:format) api/sessions#create` - login page
 * `GET /api/docs(.:format) api/docs#index` - see all of logged in user's docs
 * `POST /api/docs(.:format) api/docs#create` - create a new doc
