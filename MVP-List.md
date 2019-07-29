@@ -1,5 +1,6 @@
 1. ### `hosting on heroku` (0.5 days)
 2. ### `new account creation, login, guest/demo login` (2 days)
+* splash page
 * users sign up, sign in, log out (additional guest user demo)
 * users have no access unless signed in
 3. ### `document functionality` (3 days)
