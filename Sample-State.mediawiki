@@ -24,7 +24,8 @@
         content: "the rest is still unwritten",
         userId: 1,
         parentCommentIds: [1],
-        permission_id: 1
+        current_user_permission_id: 1,
+        permission_ids: [1, 2]
       },
       12: {
         id: 12,
@@ -32,7 +33,8 @@
         content: "wheeeee",
         userId: 2,
         parentCommentIds: []
-        permission_id: 3
+        current_user_permission_id: 5,
+        permission_ids: [4, 5]
       },
       25: {
         id: 25,
@@ -40,7 +42,8 @@
         content: "an essay or a book or something",
         userId: 3,
         parentCommentsIds: [],
-        permission_id: 5
+        current_user_permission_id: 3,
+        permission_ids: [3, 6]
       }
     },
     comments: {
