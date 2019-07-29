@@ -14,8 +14,7 @@
 * `DELETE /api/docs/:id(.:format) api/docs#destroy` - deletion of an existing doc
 
 ## `permissions`
-* `POST /api/docs/:id/edit(.:format) api/docs#edit` - create a new permission
-* `PATCH /api/docs/:id(.:format) api/docs#show` - shows a specific document based on permissions
+* `POST /api/docs/:id(.:format) api/docs#show` - shows a specific document based on permissions
 * `DELETE /api/docs/:id(.:format) api/docs#show` - shows a specific document based on permissions
  * im confused
 
