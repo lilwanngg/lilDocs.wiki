@@ -7,16 +7,22 @@ Components will render onto the page as follows
     * `Footer`
 
 The following components will be rendered in the `main component` section of the App
-
 * `/`
-  * `Splash`
+  * `nav bar`
+  * `personal - go to lilDocs`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/documents`
   * `DocumentForm` - start a new document
+    * `DocumentFormItem` - new & template documents
   * `DocumentIndex` - all existing documents
     * `DocumentIndexItem` - individual documents
-* `/documents/:documentId/edit`
-  * `DocumentForm`
+* `/documents/:documentId`
+  * `Page`
+  * `Comments`
+  * `Nav Bar`
+  * `Editing Bar`
+  * `Sign Out Button`
+  * `Share button`
