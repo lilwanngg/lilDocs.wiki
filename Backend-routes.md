@@ -9,14 +9,15 @@
 
 ## `documents`
 * `GET /api/docs(.:format) api/docs#index` - see all of logged in user's docs
+* `GET /api/docs/:id(.:format) api/docs#show` - see a specific document and all information
 * `POST /api/docs(.:format) api/docs#create` - create a new doc
 * `PATCH /api/docs/:id(.:format) api/docs#update` - updating a doc
 * `DELETE /api/docs/:id(.:format) api/docs#destroy` - deletion of an existing doc
 
 ## `permissions`
-* `POST /api/docs/:id(.:format) api/docs#show` - shows a specific document based on permissions
-* `DELETE /api/docs/:id(.:format) api/docs#show` - shows a specific document based on permissions
- * im confused
+* `POST /api/docs/:id(.:format) api/docs#create` - add a new permission
+* `PATCH /api/docs/:id(.:format) api/docs#update` - edit an existing permission
+* `DELETE /api/docs/:id(.:format) api/docs#delete` - delete an existing permission
 
 ## `comments & subcomments`
 * `POST /api/docs/:doc_id/comments(.:format) api/comments#create` - creates a new comment
