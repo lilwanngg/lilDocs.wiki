@@ -23,7 +23,8 @@
         title: "Untitled",
         content: "the rest is still unwritten",
         userId: 1,
-        parentCommentIds: [1]
+        parentCommentIds: [1],
+        permission_id: 1
       },
       12: {
         id: 12,
@@ -31,13 +32,15 @@
         content: "wheeeee",
         userId: 2,
         parentCommentIds: []
+        permission_id: 3
       },
       25: {
         id: 25,
         title: "doc3",
         content: "an essay or a book or something",
         userId: 3,
-        parentCommentsIds: []
+        parentCommentsIds: [],
+        permission_id: 5
       }
     },
     comments: {
@@ -80,7 +83,7 @@
         permission_type: edit
       },
       3: {
-        userId: 3,
+        userId: 1,
         docId: 25,
         permission_type: edit
       },
@@ -89,12 +92,12 @@
         docId: 12,
         permission_type: edit
       },
-      1: {
-        userId: 3,
+      5: {
+        userId: 1,
         docId: 12,
         permission_type: view
       },
-      2: {
+      6: {
         userId: 2,
         docId: 25,
         permission_type: view
