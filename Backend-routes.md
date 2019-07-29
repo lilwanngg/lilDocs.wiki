@@ -6,6 +6,7 @@
 ## `sessions`
 * `DELETE /api/session(.:format) api/sessions#destroy` - logout
 * `POST /api/session(.:format) api/sessions#create` - login page
+* `GET /api/session/:email(.:format) api/sessions#show` - check if email exists in database
 
 ## `documents`
 * `GET /api/docs(.:format) api/docs#index` - see all of logged in user's docs
