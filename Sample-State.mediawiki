@@ -1,24 +1,20 @@
-
-{
+ state: {
   entities: {
     users: {
       1: {
         id: 1,
         email: "user1@email.com",
-        authoredDocIds: [11],
-        authoredCommentIds: [1]
+        docIds: [11]
       },
       2: {
         id: 2,
         email: "user2@email.com",
-        authoredDocIds: [25],
-        authoredCommentIds: [],
+        docIds: [25]
       },
       3: {
         id: 3,
         email: "user3@email.com",
-        authoredDocIds: [12],
-        authoredCommentIds: [2, 4],
+        docIds: [12]
       }
     },
     documents: {
@@ -27,21 +23,21 @@
         title: "Untitled",
         content: "the rest is still unwritten",
         userId: 1,
-        commentsIds: [1, 2, 4]
+        parentCommentIds: [1]
       },
       12: {
         id: 12,
         title: "Hello world",
         content: "wheeeee",
         userId: 2,
-        commentsIds: []
+        parentCommentIds: []
       },
       25: {
         id: 25,
         title: "doc3",
         content: "an essay or a book or something",
         userId: 3,
-        commentsIds: []
+        parentCommentsIds: []
       }
     },
     comments: {
@@ -53,6 +49,7 @@
         startIndex: 0,
         endIndex: 10,
         parentComment: nil
+        childrenCommentIds: [2, 4]
       },
       2: {
         id: 2,
@@ -60,8 +57,7 @@
         docId: 11
         userId: 3,
         startIndex: 0,
-        endIndex: 10,
-        parentComment: 1
+        endIndex: 10
       },
       4: {
         id: 4,
@@ -69,36 +65,39 @@
         docId: 11
         userId: 3,
         startIndex: 14,
-        endIndex: 20,
-        parentComment: nil
+        endIndex: 20
       }
     },
-    editPermissions: {
+    permissions: {
       1: {
         userId: 1,
         docId: 11,
+        permission_type: edit
       },
       2: {
         userId: 3,
         docId: 11,
+        permission_type: edit
       },
       3: {
         userId: 3,
         docId: 25,
+        permission_type: edit
       },
       4: {
         userId: 2,
         docId: 12,
+        permission_type: edit
       },
-    }
-    viewPermissions: {
       1: {
         userId: 3,
         docId: 12,
+        permission_type: view
       },
       2: {
         userId: 2,
         docId: 25,
+        permission_type: view
       },
     }
   },
@@ -107,4 +106,4 @@
     editPermission: ["You do not have permission to edit this document"]
   },
   session: { currentUserId: 1 }
-}
+ }
