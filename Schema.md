@@ -23,14 +23,14 @@
 | **`user_id`**     | integer   | not null, indexed, foreign key |
 | **`parent_id`**   | integer   | indexed, foreign key |
 | **`doc_id`**      | integer   | not null, indexed, foreign key |
-| **`resolved`**   | boolean   |                                |
+| **`resolved`**   | boolean   | default to false                               |
 | **`created_at`**  | datetime  | not null                       |
 | **`updated_at`**  | datetime  | not null                       |
 
 
 * indexed on `comment`
 * indexed on `user_id`, `parent_id`, & `doc_id` as foreign keys belonging to the respective ids
-* only parent comment needs the boolean flag of resolved
+* every comment has a default resolved flag of false & parent comment has a dependent destroy for its dependent replies
 * first comment of a chain will not have a `parent_id`
 
 ***
@@ -51,25 +51,13 @@
 
 ***
 
-## Edit Permissions
+## Permissions
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | **`id`**          | integer   | not null, primary key          |
 | **`doc_id`**       | integer    | not null, indexed, foreign key      |
 | **`user_id`**     | integer   | not null, indexed, foreign key |
-| **`created_at`**  | datetime  | not null                       |
-| **`updated_at`**  | datetime  | not null                       |
-
-* indexed on `doc_id` and `user_id` as foreign keys
-
-***
-
-## View Permissions
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| **`id`**          | integer   | not null, primary key          |
-| **`doc_id`**       | integer    | not null, indexed, foreign key      |
-| **`user_id`**     | integer   | not null, indexed, foreign key |
+| **`permission_type`**     | string   | not null, in [:view, :edit] |
 | **`created_at`**  | datetime  | not null                       |
 | **`updated_at`**  | datetime  | not null                       |
 
