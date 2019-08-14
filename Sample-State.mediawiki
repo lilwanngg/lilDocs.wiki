@@ -75,36 +75,40 @@
       }
     },
     permissions: {
-      1: {
-        userId: 1,
-        docId: 11,
-        permission_type: edit
+      user: {
+        1: {
+          userId: 1,
+          docId: 11,
+          permission_type: edit
+        },
+        3: {
+          userId: 1,
+          docId: 25,
+          permission_type: edit
+        },
+        5: {
+          userId: 1,
+          docId: 12,
+          permission_type: view
+        }
       },
-      2: {
-        userId: 3,
-        docId: 11,
-        permission_type: edit
-      },
-      3: {
-        userId: 1,
-        docId: 25,
-        permission_type: edit
-      },
-      4: {
-        userId: 2,
-        docId: 12,
-        permission_type: edit
-      },
-      5: {
-        userId: 1,
-        docId: 12,
-        permission_type: view
-      },
-      6: {
-        userId: 2,
-        docId: 25,
-        permission_type: view
-      },
+      doc: {
+        2: {
+          userId: 3,
+          docId: 11,
+          permission_type: edit
+        },
+        4: {
+          userId: 2,
+          docId: 12,
+          permission_type: edit
+        },
+        6: {
+          userId: 2,
+          docId: 25,
+          permission_type: view
+        }
+      }
     }
   },
   errors: {
